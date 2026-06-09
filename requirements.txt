@@ -1,0 +1,23 @@
+# Основний стек
+Django==4.2.7
+djangorestframework==3.14.0
+
+# Додаткові бібліотеки
+django-cors-headers==4.3.1  # Для обробки CORS
+djangorestframework-simplejwt==5.3.0  # Для JWT аутентифікації
+drf-nested-routers==0.93.4  # Для вкладених маршрутів API
+python-dotenv==1.0.0  # Для роботи з змінними середовища
+
+# Інструменти розробки
+pytest==7.4.2  # Для тестування
+pytest-django==4.5.2  # Інтеграція Django з pytest
+pytest-cov==4.1.0  # Покриття коду тестами
+
+# Інструменти якості коду
+black==23.9.1  # Форматування коду
+isort==5.12.0  # Сортування імпортів
+flake8==6.1.0  # Лінтер коду
+mypy==1.5.1  # Статична типізація
+
+dj-database-url==2.0.0  # Для роботи з URL бази даних
+psycopg2-binary==2.9.7  # Адаптер PostgreSQL для Django
